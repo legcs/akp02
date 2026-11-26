@@ -1,0 +1,12 @@
+# secrets et données locales
+config/
+cache/
+logs/
+# environnement et construction
+.venv/
+__pycache__/
+build/
+dist/
+*.lnk
+# définitions extraites de Star Citizen : jamais publiées
+sc_telemetry/*.pb
